@@ -139,6 +139,7 @@
 
 .article {
   display: grid;
+  align-content: start;
   gap: 10px;
   min-width: 0;
 }
@@ -222,10 +223,12 @@
 
   .gallery__images {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: auto auto auto;
   }
 
   .gallery__image {
     height: 100%;
+    min-height: 0;
   }
 
   .gallery__image_sunset {
